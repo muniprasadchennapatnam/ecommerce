@@ -1,0 +1,14 @@
+h3{
+    text-align: left;
+}
+.button{
+    text-align: right;
+}
+#nav{
+    border:100px;
+    background-color:rgb(129, 105, 167);
+    
+}
+button{
+    border-radius:10px;
+}
